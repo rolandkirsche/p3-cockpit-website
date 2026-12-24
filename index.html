@@ -21,7 +21,8 @@ section{padding:88px 0}.section-kicker{color:var(--accent);font-size:12px;letter
 .download{background:linear-gradient(135deg,#172333,#101722);border:1px solid #34465c;border-radius:18px;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:30px}
 footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 [ data-en]{display:none}.en [data-de]{display:none}.en [data-en]{display:initial}.en p[data-en],.en div[data-en],.en h1[data-en],.en h2[data-en],.en h3[data-en],.en span[data-en]{display:block}
-@media(max-width:760px){.navlinks a{display:none}.hero{min-height:650px;background-position:58% center}.grid{grid-template-columns:1fr}.split{grid-template-columns:1fr}.download{display:block}.specs{grid-template-columns:1fr 1fr}section{padding:64px 0}}
+
+@media(max-width:760px){.navlinks a{display:none}.hero{min-height:650px;background-position:58% center}.grid{grid-template-columns:1fr}.split{grid-template-columns:1fr}.download{display:block}.specs{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr}.gallery-card:first-child{grid-column:auto}.gallery-card img,.gallery-card:not(:first-child) img{max-height:none}section{padding:64px 0}}
 </style>
 </head>
 <body>
@@ -48,17 +49,23 @@ footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <article class="card"><div class="ico">⌖</div><h3 data-de>Karte & Flugspur</h3><h3 data-en>Map & flight track</h3><p data-de>Karte mit Drohnenposition, Heimatpunkt und aufgezeichneter Flugspur.</p><p data-en>Map showing aircraft position, home point and recorded flight track.</p></article>
 </div></div></section>
 
+
+
 <section id="screenshots">
-  <div class="wrap">
-    <div class="section-kicker" data-de>Ein Blick ins Cockpit</div>
-    <div class="section-kicker" data-en>Inside the cockpit</div>
-    <h2 data-de>Flugdaten. Live im Blick.</h2>
-    <h2 data-en>Flight data. All in view.</h2>
-    <p class="intro" data-de>Ein Eindruck der P-OPTI-Oberfläche mit einem beispielhaften Luftbild und simulierten Flugdaten.</p>
-    <p class="intro" data-en>A look at the P-OPTI interface with sample aerial footage and simulated flight data.</p>
-    <img class="photo" src="assets/p-opti-cockpit-demo.png" alt="P-OPTI Cockpit-Demo mit Luftbild und simulierten Flugdaten">
-    <p class="note" data-de>Hinweis: Das Luftbild und die angezeigten Telemetriedaten dienen ausschließlich der Produktpräsentation. Sie sind keine Live-Aufnahme und keine echten Flugdaten.</p>
-    <p class="note" data-en>Note: The aerial image and telemetry values are for product presentation only. They are not a live feed or real flight data.</p>
+  <div class="wrap split">
+    <div>
+      <div class="section-kicker" data-de>Das P3 Cockpit</div>
+      <div class="section-kicker" data-en>The P3 Cockpit</div>
+      <h2 data-de>Alles Wichtige im Blick.</h2>
+      <h2 data-en>Everything at a glance.</h2>
+      <p class="intro" data-de>Eine kompakte Cockpit-Ansicht für Livebild, Flugstatus und Kamerabedienung. Das Bild zeigt eine Demo mit beispielhaften, simulierten Flugdaten.</p>
+      <p class="intro" data-en>A compact cockpit view for live video, flight status and camera controls. This image shows a demo with illustrative, simulated flight data.</p>
+      <p class="note" data-de>Hinweis: Luftbild und Telemetriedaten in dieser Darstellung sind illustrative Demo-Inhalte und keine Live-Aufnahme oder echten Flugdaten.</p>
+      <p class="note" data-en>Note: The aerial image and telemetry shown here are illustrative demo content, not a live feed or real flight data.</p>
+    </div>
+    <a href="assets/p-opti-cockpit-demo.png" target="_blank" rel="noopener">
+      <img class="photo" src="assets/p-opti-cockpit-demo.png" alt="P3 Cockpit Demo mit Luftbild und simulierten Flugdaten">
+    </a>
   </div>
 </section>
 
@@ -66,7 +73,7 @@ footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <div class="specs"><div class="spec"><b>iPad mini 4</b><span>Target device</span></div><div class="spec"><b>iPadOS 15.8</b><span data-de>Zielsystem</span><span data-en>Target OS</span></div><div class="spec"><b>Phantom 3 Pro</b><span data-de>Hauptplattform</span><span data-en>Primary aircraft</span></div><div class="spec"><b>Mavic Pro</b><span data-de>Ebenfalls unterstützt</span><span data-en>Also supported</span></div></div></div><img class="photo" src="assets/p3p-ground.png" alt="DJI Phantom 3 Professional quadcopter"></div></section>
 <section id="download"><div class="wrap"><div class="download"><div><div class="section-kicker" data-de>Bereit für den nächsten Flug?</div><div class="section-kicker" data-en>Ready for your next flight?</div><h2 data-de>P3 Cockpit entdecken.</h2><h2 data-en>Discover P3 Cockpit.</h2><p class="intro" data-de>Die App ist bereits gebaut. Der öffentliche Download wird vorbereitet.</p><p class="intro" data-en>The app has been built. Public distribution is being prepared.</p><p class="note" data-de>Hinweis: Vor einer Veröffentlichung muss ein neuer, für die Weitergabe geeigneter Build erstellt werden. Die derzeitige IPA enthält einen DJI-App-Key und darf laut Projektunterlagen nicht weitergegeben werden.</p><p class="note" data-en>Note: A new build suitable for distribution must be prepared before release. According to the project notes, the current IPA contains a DJI app key and must not be redistributed.</p></div><a class="btn primary" href="mailto:hello@example.com?subject=P3%20Cockpit"><span data-de>Kontakt aufnehmen</span><span data-en>Get in touch</span></a></div></div></section>
 </main>
-<footer><div class="wrap foot"><div><b>P3 COCKPIT</b> · Your Phantom. Your Control.</div><div>Independent project · Not affiliated with DJI</div><div>© 2026 P3 Cockpit</div></div></footer>
+<footer><div class="wrap foot"><div><b>P3 COCKPIT</b> · Your Phantom. Your Control.</div><div>Independent project · Not affiliated with DJI</div><div><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></div><div>© 2026 P3 Cockpit</div></div></footer>
 <script>
 const button=document.getElementById('lang');let english=false;
 button.addEventListener('click',()=>{english=!english;document.documentElement.classList.toggle('en',english);document.documentElement.lang=english?'en':'de';button.textContent=english?'DE':'EN';});

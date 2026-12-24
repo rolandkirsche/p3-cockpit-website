@@ -1,13 +1,16 @@
 P3 Cockpit – Website
 ====================
 
-Öffne index.html im Browser, um die Website lokal anzusehen.
-Die Bilddateien liegen im Ordner assets.
+Lokale Vorschau: index.html im Browser öffnen.
+Veröffentlichung: Änderungen in das GitHub-Pages-Repository pushen.
 
-Vor einer öffentlichen Veröffentlichung:
-- hello@example.com im HTML durch eine echte Kontaktadresse ersetzen.
-- Einen neuen, zur Weitergabe geeigneten App-Build erstellen.
-- Den DJI App Key aus dem auszuliefernden Build/Repository-Prozess schützen.
-- Download-Link erst ergänzen, wenn die Verteilung geklärt und freigegeben ist.
+Enthalten:
+- Zweisprachige Landingpage (Deutsch/Englisch)
+- Ein zentrales Cockpit-Demobild
+- Impressum mit Anbieterangaben nach Vorlage ITC Aachen
+- Datenschutzerklärung als an die derzeitige statische Website angepasster Entwurf
 
-Die Texte beruhen auf LIESMICH.md aus dem bereitgestellten Projektarchiv.
+Bitte vor bzw. nach Veröffentlichung prüfen:
+- Hosting- und Datenschutzangaben mit den aktuellen GitHub-Pages-Bedingungen abgleichen.
+- Bei Einbindung weiterer Dienste die Datenschutzerklärung ergänzen.
+- App-Download erst verlinken, wenn ein freigegebener Release-Build vorliegt.
